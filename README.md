@@ -1,122 +1,91 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub+Profile+%F0%9F%91%8B;Full+Stack+Web+Developer;Building+Scalable+Web+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub+Profile+%F0%9F%91%8B;Senior+.NET+Full-Stack+Developer;Building+Scalable+Web+Applications" alt="Typing SVG" />
 </div>
-
 ---
 
-## 💫 About Me
+Senior .NET Full-Stack Developer | C#, ASP.NET Core, Angular, SQL Server | Payments | Learning GenAI & Agentic AI | Founder, Bytescove
 
-I'm a passionate **Full Stack Web Developer** currently working at **Bytescove Solutions Pvt Ltd**. I specialize in building **scalable, reliable, and user-friendly web applications** that solve real-world problems.
-
-With a strong foundation in modern web technologies and a commitment to best practices, I deliver high-quality solutions that exceed client expectations.
-
+# Hi, I'm Mohit Jangid 👋
+ 
+I'm a Senior .NET Full-Stack Developer from Jaipur, India, with 7+ years of experience building web applications and APIs. I run Bytescove Solutions Pvt. Ltd., where I currently work on a payments platform covering merchant onboarding, merchant management and POS, eCommerce and phone payments.
+ 
+I enjoy solving real-world problems with software that is reliable, secure and easy to use.
+ 
+## What I work with
+- **Backend:** C#, ASP.NET Core, Web API, Microservices, SignalR
+- **Frontend:** Angular, TypeScript, JavaScript, jQuery, HTML, CSS, Bootstrap
+- **Databases:** SQL Server, MongoDB
+- **Integrations:** AWS S3, DocuSign, Razorpay, Authorize.Net, Paytm, PhonePe
+- **Tools:** Git, Bitbucket, Jira, Visual Studio, VS Code
+ 
+## Currently learning
+- Generative AI and Agentic AI
+- CI/CD pipelines
+ 
 ---
-
-## 🔗 Let's Connect
-
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Er%20Mohit%20Jangid)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-jangid-82786098/)
-
-</div>
-
----
-
+ 
 ## 💻 Tech Stack
-
+ 
 <div align="center">
-
+ 
 ### Languages
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+ 
 ### Frontend
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=for-the-badge&logo=vue.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+ 
 ### Backend
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge)
+ 
 ### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+ 
 ### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge)
+ 
 </div>
-
+ 
 ---
-
+ 
 ## 📊 GitHub Statistics
-
+ 
 <div align="center">
-
+ 
 [![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=mohit-jangid12&show_icons=true)](https://github.com/mohit-jangid12)
-
+ 
 [![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohit-jangid12&layout=compact)](https://github.com/mohit-jangid12)
-
+ 
 </div>
-
+ 
 ---
-
-## 🏆 Achievements
-
+ 
+## 🔗 Let's Connect
+ 
+I'm always open to interesting projects and conversations.
+ 
 <div align="center">
-
-![GitHub followers](https://img.shields.io/github/followers/mohit-jangid12?style=for-the-badge&color=00D9FF)
-![GitHub User's stars](https://img.shields.io/github/stars/mohit-jangid12?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=FFD700)
-![Profile views](https://komarev.com/ghpvc/?username=mohit-jangid12&style=for-the-badge&color=0e75b6)
-
-</div>
-
----
-
-## 💡 Featured Projects
-
-<div align="center">
-
-[![Readme Card](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohit-jangid12&repo=mohit-jangid12)](https://github.com/mohit-jangid12/mohit-jangid12)
-
-</div>
-
----
-
-## 🎯 What I Do
-
-- 🌐 **Web Development** - Full-stack solutions with modern frameworks  
-- ⚙️ **Backend Engineering** - Scalable APIs and microservices  
-- 🎨 **Frontend Design** - Responsive, user-centric interfaces  
-- 🔐 **Database Design** - Efficient and secure data management  
-- 🚀 **Performance Optimization** - Fast, reliable applications
-
----
-
-## ✨ Let's Build Something Amazing Together!
-
-I'm always interested in collaborating on exciting projects. Feel free to reach out!
-
-<div align="center">
-
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-jangid-82786098/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:er.mohitjangid@gmail.com)
-
+ 
 </div>
-
----
 
 <div align="center">
 
