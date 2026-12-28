@@ -1,9 +1,8 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub+Profile+%F0%9F%91%8B;Senior+.NET+Full-Stack+Developer;Building+Scalable+Web+Applications" alt="Typing SVG" />
 </div>
----
 
-Senior .NET Full-Stack Developer | C#, ASP.NET Core, Angular, SQL Server | Payments | Learning GenAI & Agentic AI | Founder, Bytescove
+Senior .NET Full-Stack Developer | C#, ASP.NET Core, Angular, SQL Server | Payments | Learning GenAI & Agentic AI | Founder, Bytescove Solutions Pvt Ltd
 
 # Hi, I'm Mohit Jangid 👋
  
