@@ -69,7 +69,7 @@ I enjoy solving real-world problems with software that is reliable, secure and e
  
 [![GitHub Stats](https://github-readme-stats-p6q6.vercel.app/api?username=mohit-jangid12&show_icons=true)](https://github.com/mohit-jangid12)
  
-[![Top Languages](https://github-readme-stats-p6q6.vercel.app/api/top-langs/?username=mohit-jangid12&layout=compact)](https://github.com/mohit-jangid12)
+[![Top Languages](https://github-readme-stats-liart-delta-39.vercel.app/api/top-langs/?username=mohit-jangid12&layout=compact)](https://github.com/mohit-jangid12)
 
 ---
  
